@@ -1,7 +1,7 @@
 -- loader: fetch protected payload, verify integrity, run
 local URL = "https://raw.githubusercontent.com/xxdowanaxx/Celery-3/main/Celery-lol.lua"
-local EXPECTED = "ca642d05d1b25525a7f2ccc5654d6881"
-local LENGTH = 76020
+local EXPECTED = "d6b11e29172188749a632ae7ecb2419d"
+local LENGTH = 76022
 
 local ok, t = pcall(function()
 	return game:HttpGet(URL)
